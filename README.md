@@ -6,8 +6,8 @@ A SQL project that cleans raw order data and then explores it to answer business
 
 | Table | Description | Key columns |
 |---|---|---|
-| `OrderList` | One row per order | `OrderID`, `OrderDate`, `CustomerName`, `OrderPriority`, location |
-| `EachOrderBreakdown` | Products within each order | `OrderID`, `ProductName`, `Sales`, `Profit`, `Quantity`, `Discount`, `SubCategory` |
+| OrderList | One row per order | OrderID, OrderDate, CustomerName, OrderPriority, location |
+| EachOrderBreakdown | Products within each order | OrderID, ProductName, Sales, Profit, Quantity, Discount, SubCategory |
 
 The tables are linked by `OrderID` (one order to many products).
 
@@ -40,7 +40,7 @@ The tables are linked by `OrderID` (one order to many products).
 
 ## SQL concepts used
 
-Joins, aggregations, `GROUP BY` and `HAVING`, subqueries, CTEs, window functions (`RANK`, `ROW_NUMBER`), string functions (`PARSENAME`, `CHARINDEX`, `LEFT`, `RIGHT`), `CASE` expressions and table constraints.
+Joins, aggregations, GROUP BY and HAVING, subqueries, CTEs, window functions (RANK, ROW_NUMBER), string functions (PARSENAME, CHARINDEX, LEFT, RIGHT), CASE expressions and table constraints.
 
 ## Files
 
@@ -55,5 +55,5 @@ Joins, aggregations, `GROUP BY` and `HAVING`, subqueries, CTEs, window functions
 
 1. Install SQL Server and SQL Server Management Studio (SSMS).
 2. Create a database and import the data as `OrderList` and `EachOrderBreakdown`.
-3. Run `DataCleaning.sql` **once, one statement at a time**. It changes the tables, so it is not safe to re-run.
+3. Run `DataCleaning.sql` **once, one statement at a time**. 
 4. Run the exploration scripts in the order listed above.
